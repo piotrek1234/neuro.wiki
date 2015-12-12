@@ -51,8 +51,8 @@ liczba | nazwa | kierunek | modyfikacja
 ---|---|---|---
 1 | yl_mod_life | 1,2,3 | +1 do życia
 1 | yl_mod_priority | 1,2,3 | +1 do inicjatywy
-1 | yl_mod_attack | 1,2,3 | +1 do siły ataku
-1 | yl_mod_attack2 | 2,3 | +1 do siły ataku
+2 | yl_mod_attack | 1,2,3 | +1 do siły ataku
+2 | yl_mod_attack2 | 2,3 | +1 do siły ataku
 1 | yl_mod_attack3 | 2,3 | +2 do siły ataku
 
 TokenAction: 5x bitwa (*yl_act_battle*), 3x ruch (*yl_act_move*), 2x odepchnięcie (*yl_act_push*)
