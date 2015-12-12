@@ -56,3 +56,27 @@ liczba | nazwa | kierunek | modyfikacja
 1 | yl_mod_attack3 | 2,3 | +2 do siły ataku
 
 TokenAction: 5x bitwa (*yl_act_battle*), 3x ruch (*yl_act_move*), 2x odepchnięcie (*yl_act_push*)
+
+## Zielone
+Sztab: (*gr_hq*) dodatkowa akcja
+
+TokenCreature:
+
+liczba | nazwa | inicjatywa | życie | atak | dodatkowa akcja | ruch
+---|---|---|---|---|---|---
+3 | gr_cre_01 | 2 | 1 | 2 | | 
+1 | gr_cre_02 | 2 | 1 | 2 | tak | 
+5 | gr_cre_03 | 3 | 1 | 2 | | 
+1 | gr_cre_04 | 3 | 1 | 2,2 | | 
+2 | gr_cre_05 | 2 | 1 | 2,2 | | 
+1 | gr_cre_06 | 3 | 1 | 2,2,3 | tak | tak
+
+TokenModule:
+
+liczba | nazwa | kierunek | modyfikacja
+---|---|---|---
+2 | gr_mod_life | 1,2,3 | +1 do życia
+3 | gr_mod_priority | 0,2,4 | +1 do inicjatywy
+2 | gr_mod_attack | 0,1,2,3,4,5 | +1 do siły ataku
+
+TokenAction: 6x bitwa (*gr_act_battle*), 8x ruch (*gr_act_move*)
