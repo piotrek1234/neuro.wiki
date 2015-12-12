@@ -88,7 +88,7 @@ TokenCreature:
 
 liczba | nazwa | inicjatywa | życie | atak | tarcza | dodatkowa akcja 
 ---|---|---|---|---|---|---
-3 | rd_cre_01 | -1 | 2 | | 2 | 
+3 | rd_cre_01 | -2 | 2 | | 2 | 
 2 | rd_cre_02 | 3 | 1 | 2 |  | 
 1 | rd_cre_03 | 1 | 2 | 2,2 |  | 
 1 | rd_cre_04 | 1 | 2 | 1,2,2 | 0,4 | 
