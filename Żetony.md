@@ -9,14 +9,14 @@ Sztab: (*bl_hq*) +1 do inicjatywy
 
 TokenCreature:
 
-liczba | nazwa | inicjatywa | życie | atak | tarcza | ruch
----|---|---|---|---|---|---
+liczba | nazwa | inicjatywa | życie | atak | tarcza 
+---|---|---|---|---|---
 1 | bl_cre_01 | 2 | 2 | 0,0,1,5 | 0,1,5
 4 | bl_cre_02 | 3 | 1 | 0,1 | 
 6 | bl_cre_03 | 2 | 1 | 0,1,5 | 
 2 | bl_cre_04 | 1 | 2 | 0,0,0 | 0
 2 | bl_cre_05 | 2 | 1 | 0,0 | 
-2 | bl_cre_06 | 3 | 1 | 0,0 |  | tak
+2 | bl_cre_06 | 3 | 1 | 0,0 |  
 
 TokenModule:
 
@@ -34,16 +34,16 @@ Sztab: (*yl_hq*) +1 do siły ataku
 
 TokenCreature:
 
-liczba | nazwa | inicjatywa | życie | atak | tarcza | ruch
----|---|---|---|---|---|---
-1 | yl_cre_01 | 2 | 1 | 0 | | tak
-1 | yl_cre_02 | 2 | 1 | 0,0,1,5 | | 
+liczba | nazwa | inicjatywa | życie | atak | tarcza 
+---|---|---|---|---|---
+1 | yl_cre_01 | 2 | 1 | 0 | 
+1 | yl_cre_02 | 2 | 1 | 0,0,1,5 |  
 3 | yl_cre_03 | 3 | 1 | 0 | | 
-1 | yl_cre_04 | 1 | 2 | 0,0,1,1,5,5 | | 
-1 | yl_cre_05 | 2 | 2 | 0,1,5 | | 
-3 | yl_cre_06 | 3 | 1 | 0,0 | | 
-2 | yl_cre_07 | 1 | 1 | 0 | 0 | 
-1 | yl_cre_08 | 2 | 1 | 0 | 1,5 | 
+1 | yl_cre_04 | 1 | 2 | 0,0,1,1,5,5 | 
+1 | yl_cre_05 | 2 | 2 | 0,1,5 | 
+3 | yl_cre_06 | 3 | 1 | 0,0 | 
+2 | yl_cre_07 | 1 | 1 | 0 | 0 
+1 | yl_cre_08 | 2 | 1 | 0 | 1,5 
 
 TokenModule:
 
@@ -62,14 +62,14 @@ Sztab: (*gr_hq*) dodatkowa akcja
 
 TokenCreature:
 
-liczba | nazwa | inicjatywa | życie | atak | dodatkowa akcja | ruch
----|---|---|---|---|---|---
-3 | gr_cre_01 | 2 | 1 | 0 | | 
-1 | gr_cre_02 | 2 | 1 | 0 | tak | 
-5 | gr_cre_03 | 3 | 1 | 0 | | 
-1 | gr_cre_04 | 3 | 1 | 0,0 | | 
-2 | gr_cre_05 | 2 | 1 | 0,0 | | 
-1 | gr_cre_06 | 3 | 1 | 0,0,1 | tak | tak
+liczba | nazwa | inicjatywa | życie | atak | dodatkowa akcja
+---|---|---|---|---|---
+3 | gr_cre_01 | 2 | 1 | 0 | 
+1 | gr_cre_02 | 2 | 1 | 0 | tak 
+5 | gr_cre_03 | 3 | 1 | 0 | 
+1 | gr_cre_04 | 3 | 1 | 0,0 | 
+2 | gr_cre_05 | 2 | 1 | 0,0 | 
+1 | gr_cre_06 | 3 | 1 | 0,0,1 | tak 
 
 TokenModule:
 
